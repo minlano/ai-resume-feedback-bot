@@ -1,0 +1,26 @@
+# 폰트 파일 안내
+
+이 폴더에는 PDF 생성을 위한 한글 폰트 파일이 들어갑니다.
+
+## 필요한 폰트 파일:
+- NanumGothic-Regular.ttf (나눔고딕 일반)
+- NanumGothic-Bold.ttf (나눔고딕 굵게) - 선택사항
+
+## 폰트 다운로드 방법:
+
+### 1. 나눔글꼴 공식 사이트
+https://hangeul.naver.com/font
+
+### 2. Google Fonts
+https://fonts.google.com/noto/specimen/Noto+Sans+KR
+
+### 3. 직접 다운로드 (무료)
+- 나눔고딕: https://github.com/naver/nanumfont/releases
+
+## 설치 방법:
+1. 위 사이트에서 NanumGothic-Regular.ttf 다운로드
+2. 이 폴더(assets/fonts/)에 파일 복사
+3. 앱 재시작
+
+## 라이선스:
+나눔글꼴은 SIL Open Font License로 상업적 사용 가능합니다.
