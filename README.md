@@ -11,10 +11,13 @@
 [![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4-green.svg)](https://openai.com/)
 [![Google](https://img.shields.io/badge/Google-Gemini-orange.svg)](https://ai.google.dev/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B.svg)](https://ai-resume-feedback.streamlit.app/)
 
 *전문적인 AI 피드백으로 완벽한 자기소개서를 만들어보세요*
 
-[🚀 빠른 시작](#-빠른-시작) • [📖 사용법](#-사용법) • [🛠️ 설치](#️-설치) • [🎯 기능](#-주요-기능) • [📝 예제](#-사용-예제)
+**🌐 [라이브 데모 체험하기](https://ai-resume-feedback.streamlit.app/) 🌐**
+
+[🚀 빠른 시작](#-빠른-시작) • [📖 사용법](#-사용법) • [🛠️설치](#️-설치) • [🎯 기능](#-주요-기능) • [📝 예제](#-사용-예제)
 
 </div>
 
